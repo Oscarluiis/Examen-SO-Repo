@@ -1,0 +1,13 @@
+{
+  "name": "examen-sistemas-operativos",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-debian-12",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "github.copilot.editor.enableAutoCompletions": false
+      }
+    }
+  }
+}
